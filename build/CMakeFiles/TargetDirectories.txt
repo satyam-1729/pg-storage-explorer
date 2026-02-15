@@ -1,2 +1,0 @@
-/Users/satyambehera/Desktop/personal/pg-storage-explorer/build/CMakeFiles/edit_cache.dir
-/Users/satyambehera/Desktop/personal/pg-storage-explorer/build/CMakeFiles/rebuild_cache.dir
